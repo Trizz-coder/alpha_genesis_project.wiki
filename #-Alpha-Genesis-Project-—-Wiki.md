@@ -1,6 +1,3 @@
-
-# Alpha Genesis Project — Wiki
-
 **Alpha Genesis Crypto Suite** & **Alpha Grid Markets** — a multi-chain
 cryptocurrency and trading platform built with Vite, TypeScript, Tailwind CSS
 and PWA support.
